@@ -1,8 +1,9 @@
 <template>
   <div>
-    <h1>Kuyyai</h1>
-    <AppAlert>
-      mak
-    </AppAlert>
+    <v-app>
+    <NuxtLayout>
+      <NuxtPage />
+    </NuxtLayout>
+  </v-app>
   </div>
 </template>
